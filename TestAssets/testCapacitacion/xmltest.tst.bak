@@ -1,0 +1,9 @@
+---
+parasoftVersion: 2025.2.0
+productVersion: 10.7.3
+schemaVersion: 3
+suite:
+  $type: TestSuite
+  name: Test Suite
+  hasEnvironmentConfig: true
+  lastModifiedBy: arami
