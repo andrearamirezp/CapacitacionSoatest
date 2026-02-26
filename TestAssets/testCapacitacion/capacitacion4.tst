@@ -193,3 +193,119 @@ suite:
         fixedValue:
           $type: StringTestValue
         selectedIndex: 1
+  - $type: RESTClientToolTest
+    name: REST Client 2
+    testID: 2
+    tool:
+      $type: RESTClient
+      iconName: RESTClient
+      name: REST Client 2
+      formJson:
+        value:
+          $type: ElementValue
+          writeType: true
+          hasReference: true
+          qnameAsString: :root
+          replacedColumn: ""
+          values:
+          - $type: ComplexValue
+            replacedColumn: ""
+            attributes:
+            - replacedColumn: ""
+              value:
+                $type: StringValue
+                replacedColumn: ""
+                value: object
+              useValue: true
+            compositorValue: true
+            compositorValueObj:
+              replacedColumn: ""
+              values:
+                $type: CompositorValueSetCollectionSet
+                set:
+                - $type: CompositorValueSet
+        elementTypeName: root
+      jsonBuilder:
+        hasValue: true
+        value:
+          $type: JSONObjectValue
+          nameIsNull: true
+      xmlBuilder: false
+      formInput:
+        value:
+          $type: ElementValue
+          writeType: true
+          type:
+            $type: ElementType
+            bodyType:
+              $type: ComplexType
+              namespace: ""
+              name: anonymous
+              compositor: true
+              compositorObj:
+                $type: SequenceCompositor
+          replacedColumn: ""
+          values:
+          - $type: ComplexValue
+            replacedColumn: ""
+            compositorValue: true
+            compositorValueObj:
+              replacedColumn: ""
+              values:
+                $type: CompositorValueSetCollectionSet
+                set:
+                - $type: CompositorValueSet
+      jmsMessageOutputProvider:
+        $type: JMSMessageOutputProvider
+        jmsOutputProviderRequest:
+          $type: JMSOutputProvider
+          name: Request Object
+          menuName: Object
+        jmsOutputProviderResponse:
+          $type: JMSOutputProvider
+          name: Response Message Object
+          menuName: Message Object
+      transportProperties:
+        manager:
+          protocol: 1
+        messageExchangePattern:
+          inverted: true
+      outputProviders:
+        requestHeader:
+          $type: HTTPNamedToolOutputProvider
+          menuName: Transport Header
+          name: Request Transport Header
+        responseHeader:
+          $type: HTTPNamedToolOutputProvider
+          menuName: Transport Header
+          name: Response Transport Header
+        xmlRequestOutput:
+          $type: NamedXMLToolOutputProvider
+          menuName: Traffic
+          name: Request Traffic
+        trafficOutput:
+          m_name: Traffic Stream
+        objectOutput:
+          $type: ObjectOutputProvider
+          outputTools:
+          - $type: TrafficViewer
+            iconName: TrafficViewer
+            name: Traffic Viewer
+          name: Traffic Object
+      literal:
+        use: 1
+        text:
+          MessagingClient_LiteralMessage: ""
+          type: application/json
+      mode: Literal
+      literalQuery:
+        isPropertiesRef: true
+      resourceMethod:
+        httpMethod: GET
+      baseUrl:
+        values:
+        - $type: ScriptedValue
+        - $type: WadlTestValue
+        fixedValue:
+          $type: StringTestValue
+        selectedIndex: 1
